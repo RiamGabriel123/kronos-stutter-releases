@@ -1,0 +1,76 @@
+name: Sync Update Manifest & Deploy Pages
+
+on:
+  release:
+    types: [ published, edited, deleted, released, prereleased ]
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Regenerate manifest.json & verify download URLs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/generate_update_manifest.mjs --repo "${{ github.repository }}" --out manifest.json --verify-links
+
+      - name: Commit updated manifest.json if changed
+        run: |
+          if [[ -n "$(git status --porcelain manifest.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add manifest.json
+            git commit -m "chore: sync manifest.json from GitHub Releases"
+            git push
+          else
+            echo "manifest.json is already up to date."
+          fi
+
+  deploy-pages:
+    needs: sync-manifest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main (with updated manifest.json)
+        uses: actions/checkout@v4
+
+      - name: Assemble clean public static bundle
+        run: |
+          mkdir -p _site
+          cp index.html changelog.html styles.css app.js releases-client.js manifest.json robots.txt sitemap.xml _headers _site/
+          cp -R assets _site/assets
+          touch _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

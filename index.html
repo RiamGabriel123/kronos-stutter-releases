@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kronos Stutter — Plugin Gratuito de Stutter, Pitch Ramp &amp; Complex Engine</title>
+  <meta name="description" content="Kronos Stutter é um plugin VST3, AU e Standalone 100% gratuito com edição de curvas livres em tempo real, sequenciador Complex de 16 steps, Stutter Ramp exponencial, filtros 24dB, captura da DAW e comparação A/B.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Kronos Audio Lab">
+  <meta property="og:title" content="Kronos Stutter — Plugin Gratuito de Stutter &amp; Modulação Rítmica">
+  <meta property="og:description" content="100% gratuito para Windows e macOS. Grave direto da sua DAW, esculpa acelerações rítmicas de 1/2 a 1/64 EXP e arraste o WAV 24-bit pronto para a timeline.">
+  <meta property="og:url" content="https://riamgabriel123.github.io/kronos-stutter-releases/">
+  <meta property="og:image" content="https://riamgabriel123.github.io/kronos-stutter-releases/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kronos Stutter — Plugin VST3 / AU / Standalone 100% Gratuito">
+  <meta name="twitter:description" content="Demonstração audiovisual em 1080p 60 FPS e download gratuito integrado ao GitHub Releases.">
+  <meta name="twitter:image" content="https://riamgabriel123.github.io/kronos-stutter-releases/assets/og-banner.png">
+  <link rel="canonical" href="https://riamgabriel123.github.io/kronos-stutter-releases/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Kronos Stutter",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Windows 10, Windows 11, macOS",
+    "softwareVersion": "1.0.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Kronos Audio Lab"
+    },
+    "downloadUrl": "https://riamgabriel123.github.io/kronos-stutter-releases/#download"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-mark" aria-label="Kronos Stutter Início">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>KRONOS STUTTER</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Seções principais">
+        <a href="#recursos">Recursos em Vídeo</a>
+        <a href="#ab-console">Comparação A/B</a>
+        <a href="#compatibilidade">DAWs &amp; Specs</a>
+        <a href="#download">Download Grátis</a>
+        <a href="changelog.html">Histórico</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#ab-console" class="btn">Ouvir A/B</a>
+        <a href="#download" class="btn btn-primary" data-bind="nav-download">Baixar Grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-header">
+          <span class="eyebrow mint">Kronos Audio Lab · Plugin 100% Gratuito · VST3 / AU / Standalone</span>
+          <h1>Controle cirúrgico de stutter, curvas livres e transições rítmicas em tempo real</h1>
+          <p class="hero-lead">
+            Capture o áudio direto do canal da sua DAW, esculpa acelerações rítmicas de 1/2 a 1/64,
+            programe sequências Complex de 16 steps com Formant Lock e arraste o WAV renderizado em 24 bits
+            sem sair da janela do plugin — totalmente gratuito.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#download" class="btn btn-primary btn-lg" data-bind="hero-download">Baixar Gratuitamente</a>
+            <a href="#recursos" class="btn btn-lg">Ver os 8 Vídeos por Módulo</a>
+          </div>
+          <p class="hero-release-pill" data-bind="hero-release-pill">
+            100% Gratuito · Conectado automaticamente ao GitHub Releases · Sem assinatura ou custos ocultos
+          </p>
+          <div class="hero-meta" aria-label="Especificações rápidas">
+            <span>49 Presets em 12 Categorias</span>
+            <span>Sequenciador Complex 16-Steps</span>
+            <span>UI Real-Time 60 FPS · Notificador ATT Integrado</span>
+            <span>Windows x64 &amp; macOS</span>
+          </div>
+        </div>
+
+        <div class="video-stage hero-video-stage">
+          <div class="video-frame">
+            <video id="vid-hero" class="showcase-video"
+                   poster="assets/videos/01-hero-overview-poster.webp"
+                   autoplay loop muted playsinline preload="metadata"
+                   aria-label="Demonstração em vídeo da interface completa do Kronos Stutter">
+              <source src="assets/videos/01-hero-overview.webm" type="video/webm">
+              <source src="assets/videos/01-hero-overview.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-bar">
+            <span class="hud-badge">CAPTURA REAL DO PLUGIN · 1080P 60 FPS</span>
+            <div class="video-hud-group">
+              <button type="button" class="hud-pill" data-audio-toggle="vid-hero" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+              <button type="button" class="hud-pill" data-modal-video="01-hero-overview" data-modal-title="Visão Geral da Workstation Kronos Stutter">Expandir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE QUICK STRIP -->
+    <nav class="module-strip" aria-label="Navegação rápida dos módulos">
+      <div class="container strip-list">
+        <a class="strip-chip" href="#mod-curvas">Editor de Curvas</a>
+        <a class="strip-chip" href="#mod-complex">Ritmo &amp; Complex</a>
+        <a class="strip-chip" href="#mod-ramp">Stutter Ramp &amp; Tape Stop</a>
+        <a class="strip-chip" href="#mod-envelope">Envelope &amp; Stereo</a>
+        <a class="strip-chip" href="#mod-avancado">Formante, Filtros &amp; MIDI</a>
+        <a class="strip-chip" href="#mod-presets">Presets, A/B &amp; Macros</a>
+        <a class="strip-chip" href="#mod-captura">Captura &amp; Drag WAV</a>
+        <a class="strip-chip" href="#download">Central de Downloads</a>
+      </div>
+    </nav>
+
+    <!-- MODULAR FEATURE VIDEOS -->
+    <section id="recursos" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Demonstração modular em ação</span>
+          <h2>Um vídeo dedicado para cada engrenagem real do Kronos Stutter</h2>
+          <p>
+            Cada clipe abaixo foi capturado diretamente da engine C++ original do plugin em 1920x1080 a 60 FPS,
+            mostrando resposta visual instantânea da waveform, movimento natural dos controles e som processado em tempo real.
+          </p>
+        </div>
+
+        <div class="modules-stack">
+          <!-- Feature 02: Waveform & Curve Editor -->
+          <article id="mod-curvas" class="feature-split">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 01 · Waveform &amp; Curvas</span>
+              <h3>Desenhe acelerações, builds e tensões de curva com zero travamento</h3>
+              <p>
+                Clique duas vezes para criar ou remover nós livres sobre a forma de onda, dobre segmentos com precisão
+                contínua ou dispare curvas prontas (Linear, Ease-In, Ease-Out e S-Curve) enquanto alterna entre os modos
+                <strong>EDIT</strong> e <strong>LIVE</strong>.
+              </p>
+              <ul class="feature-points">
+                <li>Atualização instantânea do resultado processado em amarelo âmbar sobre o áudio original.</li>
+                <li>Encaixe inteligente na grade rítmica ou ajuste livre sem degraus.</li>
+                <li>Alternância imediata de visualização entre <strong>ORIGINAL</strong> e <strong>RESULT</strong>.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/02-waveform-curve.mp4" download="KronosStutter_02_Waveform_Curve_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/02-waveform-curve.webm" download="KronosStutter_02_Waveform_Curve_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-02" class="showcase-video" poster="assets/videos/02-waveform-curve-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/02-waveform-curve.webm" type="video/webm">
+                  <source data-src="assets/videos/02-waveform-curve.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Waveform &amp; Nós</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-02" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="02-waveform-curve" data-modal-title="Editor de Waveform e Curvas Livres">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 03: Rhythm, Grid & Complex Sequencer -->
+          <article id="mod-complex" class="feature-split reverse">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 02 · Ritmo, Grade &amp; Complex</span>
+              <h3>Subdivisões musicais, modo FREE em ms e sequenciador Complex de 16 steps</h3>
+              <p>
+                Salte entre subdivisões clássicas de <strong>1/2 a 1/32</strong>, ajuste milissegundos exatos no modo
+                <strong>FREE</strong> ou ative o modo <strong>CPLX</strong> para encadear steps independentes com efeitos
+                de repetição, travamento, reverso e desaceleração de fita.
+              </p>
+              <ul class="feature-points">
+                <li>7 modos por step: <strong>ROLL</strong>, <strong>STUCK</strong>, <strong>PLAY</strong>, <strong>SLOW</strong>, <strong>RISE</strong>, <strong>REV</strong> e <strong>GAP</strong>.</li>
+                <li>Controle de fonte por compasso: <strong>FOLLOW</strong>, <strong>HOLD</strong>, <strong>HITS</strong> e gerador <strong>RND</strong>.</li>
+                <li>Ajuste numérico preciso para <strong>SLICE</strong>, <strong>TOM (-24 a +24 st)</strong> e <strong>DRY / WET MIX</strong>.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/03-rhythm-grid-complex.mp4" download="KronosStutter_03_Rhythm_Complex_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/03-rhythm-grid-complex.webm" download="KronosStutter_03_Rhythm_Complex_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-03" class="showcase-video" poster="assets/videos/03-rhythm-grid-complex-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/03-rhythm-grid-complex.webm" type="video/webm">
+                  <source data-src="assets/videos/03-rhythm-grid-complex.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Ritmo &amp; CPLX</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-03" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="03-rhythm-grid-complex" data-modal-title="Ritmo, Grade e Complex Sequencer">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 04: Stutter Ramp & Tape Stop -->
+          <article id="mod-ramp" class="feature-split">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 03 · Stutter Ramp &amp; Tape Stop</span>
+              <h3>Acelere qualquer frase até 1/64 EXP e finalize com freio analógico Tape Stop</h3>
+              <p>
+                Com chave dedicada <strong>ATIVO / DESLIGADO</strong>, o painel Stutter Ramp adapta automaticamente o alvo de
+                subdivisão (<strong>1/16, 1/32, 1/64</strong>) ao tempo final em milissegundos no modo FREE, com resposta
+                <strong>LIN</strong> ou <strong>EXP</strong> e parada de fita em <strong>1 Beat</strong> ou <strong>2 Beats</strong>.
+              </p>
+              <ul class="feature-points">
+                <li>Transição sem cliques de groove constante para builds acelerados de alta tensão.</li>
+                <li>Painel adaptativo que mostra exatamente o parâmetro relevante ao modo escolhido.</li>
+                <li>Freio Tape Stop integrado ao final da frase para quedas instantâneas antes do drop.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/04-stutter-ramp-tapestop.mp4" download="KronosStutter_04_Stutter_Ramp_TapeStop_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/04-stutter-ramp-tapestop.webm" download="KronosStutter_04_Stutter_Ramp_TapeStop_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-04" class="showcase-video" poster="assets/videos/04-stutter-ramp-tapestop-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/04-stutter-ramp-tapestop.webm" type="video/webm">
+                  <source data-src="assets/videos/04-stutter-ramp-tapestop.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Ramp &amp; Tape Stop</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-04" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="04-stutter-ramp-tapestop" data-modal-title="Stutter Ramp e Tape Stop Integrado">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 05: Envelope & Stereo Ping-Pong -->
+          <article id="mod-envelope" class="feature-split reverse">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 04 · Envelope &amp; Estéreo</span>
+              <h3>Três knobs essenciais para lapidar punch, gate e abertura estéreo</h3>
+              <p>
+                Transforme sequências secas em texturas tridimensionais com <strong>FADE IN</strong> de ataque controlado,
+                <strong>FADE OUT</strong> percussivo por slice e <strong>STEREO</strong> ping-pong alternado entre os canais L/R,
+                todos com chaves direcionais de automação interna (<strong>OFF / ▲ / ▼</strong>).
+              </p>
+              <ul class="feature-points">
+                <li>Automação ascendente ou descendente progressiva do primeiro ao último compasso.</li>
+                <li>Gating limpo sem estalos digitais mesmo em repetições de 1/64.</li>
+                <li>Suporte completo ao botão direito para vincular à automação direta da sua DAW.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/05-envelope-stereo.mp4" download="KronosStutter_05_Envelope_Stereo_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/05-envelope-stereo.webm" download="KronosStutter_05_Envelope_Stereo_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-05" class="showcase-video" poster="assets/videos/05-envelope-stereo-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/05-envelope-stereo.webm" type="video/webm">
+                  <source data-src="assets/videos/05-envelope-stereo.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Envelope &amp; L/R</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-05" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="05-envelope-stereo" data-modal-title="Envelope por Slice e Stereo Ping-Pong">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 06: Advanced Deck -->
+          <article id="mod-avancado" class="feature-split">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 05 · Avançado, Formante &amp; Filtros</span>
+              <h3>Preservação vocal, filtros ressonantes 24dB/oct e controle MIDI de performance</h3>
+              <p>
+                A aba <strong>AVANÇADO &amp; FILTROS</strong> organiza com clareza cirúrgica: rampa de pitch por escala musical
+                (como <em>Phrygian</em>) com <strong>Formant Lock</strong>, varreduras automáticas <strong>HP / LP 24dB</strong> com
+                <strong>Space Tail</strong> e flags de palco como <strong>MIDI PITCH</strong>, <strong>SLICE CHOP</strong>,
+                <strong>FIT DROP</strong>, <strong>KS C3-B3</strong> e <strong>WET STEM</strong>.
+              </p>
+              <ul class="feature-points">
+                <li><strong>FIT DROP</strong> ajusta a frase editada ao próximo compasso automaticamente via MIDI.</li>
+                <li>Qualquer nota do Piano Roll dispara o áudio já editado sem perder modulações ao fechar a janela.</li>
+                <li>Exportação seletiva apenas do efeito (<strong>WET STEM</strong>) normalizada a <strong>-0.3 dBFS</strong>.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/06-advanced-filters-formant.mp4" download="KronosStutter_06_Advanced_Filters_Formant_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/06-advanced-filters-formant.webm" download="KronosStutter_06_Advanced_Filters_Formant_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-06" class="showcase-video" poster="assets/videos/06-advanced-filters-formant-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/06-advanced-filters-formant.webm" type="video/webm">
+                  <source data-src="assets/videos/06-advanced-filters-formant.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Deck Avançado</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-06" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="06-advanced-filters-formant" data-modal-title="Deck Avançado: Formant Lock, Filtros 24dB e MIDI">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 07: Presets, A/B Compare & Macros -->
+          <article id="mod-presets" class="feature-split reverse">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 06 · 49 Presets, A/B &amp; Macros</span>
+              <h3>Biblioteca pronta para produção, comparação A/B e 6 slots de Macro instantâneos</h3>
+              <p>
+                Navegue por <strong>49 presets de fábrica</strong> divididos em 12 categorias musicais, salve seus próprios
+                timbres, compare variações com <strong>A/B</strong> e <strong>A&gt;B</strong> sem hesitação e armazene até
+                <strong>6 variações</strong> nos slots de <strong>MACROS</strong> para disparar ao vivo via teclado.
+              </p>
+              <ul class="feature-points">
+                <li>Categorias dedicadas: <em>Builds</em>, <em>Tremolo Gates</em>, <em>Complex Catches</em>, <em>Complex Tape</em> e <em>Glitch</em>.</li>
+                <li>Histórico completo de <strong>Undo / Redo</strong> direto no cabeçalho superior.</li>
+                <li>Notificador nativo <strong>ATT</strong> com comparação SemVer e canal Estável/Beta dentro do plugin.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/07-presets-macros-ab.mp4" download="KronosStutter_07_Presets_Macros_AB_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/07-presets-macros-ab.webm" download="KronosStutter_07_Presets_Macros_AB_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-07" class="showcase-video" poster="assets/videos/07-presets-macros-ab-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/07-presets-macros-ab.webm" type="video/webm">
+                  <source data-src="assets/videos/07-presets-macros-ab.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Presets &amp; Macros</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-07" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="07-presets-macros-ab" data-modal-title="49 Presets, Compare A/B e Macros">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 08: Live DAW Capture, Transients & Drag WAV -->
+          <article id="mod-captura" class="feature-split">
+            <div class="feature-copy">
+              <span class="feature-index">Módulo 07 · Captura DAW &amp; Drag WAV</span>
+              <h3>Grave da DAW, alinhe o transiente e arraste o áudio pronto direto para a timeline</h3>
+              <p>
+                Com um clique em <strong>CAPTURAR</strong>, o Kronos Stutter grava o sinal que passa pelo canal em sincronia
+                com o BPM do projeto, detecta transientes automaticamente para navegação rápida (&lt; / &gt;) e gera um
+                arquivo pronto para soltar direto na pista via <strong>ARRASTAR WAV</strong> ou salvar via <strong>EXPORTAR WAV</strong>.
+              </p>
+              <ul class="feature-points">
+                <li>Alinhamento automático ao próximo compasso (<strong>ON BAR</strong>) e trava de comprimento em Bars.</li>
+                <li>Proteção inteligente contra loop de auto-carregamento ao arrastar o próprio WAV de volta.</li>
+                <li>Saída limpa em <strong>WAV 24-bit</strong> normalizada a <strong>-0.3 dBFS</strong> pronta para mixagem.</li>
+              </ul>
+              <div class="media-export-row">
+                <a class="media-link" href="assets/videos/08-capture-ab-drag-daw.mp4" download="KronosStutter_08_Capture_Drag_DAW_1080p60.mp4">Baixar Clipe MP4</a>
+                <a class="media-link" href="assets/videos/08-capture-ab-drag-daw.webm" download="KronosStutter_08_Capture_Drag_DAW_1080p60.webm">WebM</a>
+              </div>
+            </div>
+            <div class="feature-media video-stage">
+              <div class="video-frame">
+                <video id="vid-08" class="showcase-video" poster="assets/videos/08-capture-ab-drag-daw-poster.webp" loop muted playsinline preload="none">
+                  <source data-src="assets/videos/08-capture-ab-drag-daw.webm" type="video/webm">
+                  <source data-src="assets/videos/08-capture-ab-drag-daw.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="video-bar">
+                <span class="hud-badge">Captura &amp; Export</span>
+                <div class="video-hud-group">
+                  <button type="button" class="hud-pill" data-audio-toggle="vid-08" data-muted-label="Ativar áudio" aria-pressed="false">Ativar áudio</button>
+                  <button type="button" class="hud-pill" data-modal-video="08-capture-ab-drag-daw" data-modal-title="Captura da DAW, Transientes e Exportação WAV">Expandir</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE BEFORE / AFTER AUDIO CONSOLE -->
+    <section id="ab-console" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow mint">Teste sonoro interativo em fase exata</span>
+          <h2>Compare Original vs. Kronos Stutter em tempo real</h2>
+          <p>
+            Selecione um dos quatro loops processados diretamente pelo renderizador do plugin e alterne entre
+            <strong>ORIGINAL</strong> e <strong>KRONOS STUTTER</strong> sem perder o tempo do compasso.
+          </p>
+        </div>
+
+        <div class="ab-console">
+          <div class="ab-presets" role="tablist" aria-label="Exemplos sonoros A/B">
+            <button type="button" class="ab-preset-tab is-active" data-track-index="0">
+              <strong>TechHouse Groove</strong>
+              <span>1/8 → 1/32 EXP · Tape Stop 1B</span>
+            </button>
+            <button type="button" class="ab-preset-tab" data-track-index="1">
+              <strong>Vocal Formant Catch</strong>
+              <span>Complex 16-Step · Formant 72%</span>
+            </button>
+            <button type="button" class="ab-preset-tab" data-track-index="2">
+              <strong>Neuro Filter Sweep</strong>
+              <span>HP/LP 24dB Auto-Sweep · Tail 48%</span>
+            </button>
+            <button type="button" class="ab-preset-tab" data-track-index="3">
+              <strong>Melodic Pluck Drop</strong>
+              <span>Pitch Ramp +12 st · Tape Stop 2B</span>
+            </button>
+          </div>
+
+          <div class="ab-toolbar">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <button type="button" id="abPlayBtn" class="btn btn-mint">Tocar Comparação</button>
+              <div class="ab-switch-group" role="group" aria-label="Alternar sinal seco ou processado">
+                <button type="button" id="abModeDry" class="ab-mode-btn is-dry" aria-pressed="false">ORIGINAL (DRY)</button>
+                <button type="button" id="abModeWet" class="ab-mode-btn is-wet is-active" aria-pressed="true">KRONOS STUTTER</button>
+              </div>
+            </div>
+            <div id="abPresetDesc" style="color:var(--text-secondary);font-size:0.88rem;">
+              Stutter 1/8 → 1/32 EXP · Tape Stop 1B · Stereo 65%
+            </div>
+          </div>
+
+          <div class="ab-wave-wrap" title="Clique em qualquer ponto para navegar no loop">
+            <canvas id="abWaveCanvas" class="ab-wave-canvas"></canvas>
+          </div>
+
+          <div class="ab-telemetry">
+            <span id="abTimeReadout">KRONOS STUTTER (PROCESSADO) · 0.00s / 7.50s</span>
+            <div class="media-export-row">
+              <a id="abDownloadDry" class="media-link" href="assets/audio/ab_01_techhouse_dry.wav" download>Baixar Original WAV</a>
+              <a id="abDownloadWet" class="media-link" href="assets/audio/ab_01_techhouse_wet.wav" download>Baixar Processado WAV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY & TECHNICAL SPECS -->
+    <section id="compatibilidade" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Compatibilidade &amp; Especificações Técnicas</span>
+          <h2>Pronto para rodar nas principais DAWs e plataformas de estúdio</h2>
+        </div>
+
+        <div class="compat-grid">
+          <div class="panel-card">
+            <h3>Formatos &amp; Sistemas</h3>
+            <p style="color:var(--text-secondary);font-size:0.9rem;margin-top:0;">
+              Arquitetura nativa em C++20 com JUCE 9 e renderização gráfica leve sem gargalos mesmo sob automação intensa.
+            </p>
+            <div class="tag-cloud">
+              <span class="spec-tag">VST3 Windows (x64)</span>
+              <span class="spec-tag">VST3 macOS (Intel / Silicon)</span>
+              <span class="spec-tag">AU macOS (Audio Unit)</span>
+              <span class="spec-tag">Standalone App</span>
+              <span class="spec-tag soon">AAX Pro Tools (Planejado)</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>DAWs Suportadas</h3>
+            <p style="color:var(--text-secondary);font-size:0.9rem;margin-top:0;">
+              Sincronização automática de BPM com o host e persistência integral do áudio capturado e das modulações ao salvar e reabrir projetos.
+            </p>
+            <div class="tag-cloud">
+              <span class="spec-tag">FL Studio</span>
+              <span class="spec-tag">Ableton Live</span>
+              <span class="spec-tag">Logic Pro</span>
+              <span class="spec-tag">Steinberg Cubase</span>
+              <span class="spec-tag">Studio One</span>
+              <span class="spec-tag">REAPER</span>
+              <span class="spec-tag soon">Avid Pro Tools (Futuro)</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>Especificações de Áudio</h3>
+            <p style="color:var(--text-secondary);font-size:0.9rem;margin-top:0;">
+              Motor dual de edição offline sem cliques e disparo polifônico por MIDI em qualquer região do teclado.
+            </p>
+            <div class="tag-cloud">
+              <span class="spec-tag">44.1kHz a 192kHz / 64-bit DSP</span>
+              <span class="spec-tag">Exportação WAV 24-bit (-0.3 dBFS)</span>
+              <span class="spec-tag">Zoom de Interface 75%–150%</span>
+              <span class="spec-tag">Checagem ATT Assíncrona + SHA-256</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENTRAL DE DOWNLOADS (DYNAMICALLY POWERED BY MANIFEST + GITHUB RELEASES) -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow mint">100% Gratuito · Central Oficial de Downloads</span>
+          <h2>Baixe a versão mais recente direto das GitHub Releases</h2>
+          <p>
+            Detecção automática do seu sistema operacional, verificação de integridade SHA-256 e listagem exclusiva dos instaladores realmente publicados.
+          </p>
+        </div>
+
+        <div id="downloadCenterRoot">
+          <div class="dl-panel">
+            <p class="dl-meta-line">Consultando manifest.json e GitHub Releases em tempo real...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="faq-heading">Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+              <span>O Kronos Stutter é realmente 100% gratuito?</span>
+              <span>+</span>
+            </button>
+            <div id="faq-1" class="faq-panel">
+              Sim. Todos os recursos mostrados nesta página — editor de curvas, sequenciador Complex, Stutter Ramp, filtros 24dB, captura da DAW, exportação WAV 24-bit e todas as futuras atualizações da linha v1.x — são 100% gratuitos, sem assinatura, watermark ou limite de tempo.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Ao fechar a janela do plugin no Ableton ou em outras DAWs, minhas edições continuam salvas?</span>
+              <span>+</span>
+            </button>
+            <div id="faq-2" class="faq-panel" hidden>
+              Sim. O áudio capturado, nós de curva livre, parâmetros de Stutter Ramp e Complex Steps são gravados no bloco de estado do projeto da DAW e aplicados antes do encerramento do editor, mantendo exatamente o som editado ao reabrir ou tocar no Piano Roll.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>Preciso tocar apenas a nota C5 no Piano Roll para ouvir meu stutter?</span>
+              <span>+</span>
+            </button>
+            <div id="faq-3" class="faq-panel" hidden>
+              Não. Por padrão o plugin responde a qualquer nota tocada no Piano Roll mantendo o timbre original do seu sample, e você pode habilitar o modo MIDI Pitch a qualquer momento para transpor cromaticamente pelo teclado.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Como funciona a notificação de atualizações dentro do plugin (ATT)?</span>
+              <span>+</span>
+            </button>
+            <div id="faq-4" class="faq-panel" hidden>
+              O plugin verifica assincronamente em segundo plano (nunca na thread de áudio) o manifesto público de versões usando SemVer 2.0. Você pode consultar manualmente a qualquer momento, desativar verificações automáticas ou escolher entre receber apenas versões Estáveis ou também versões Beta/Alpha — nenhum arquivo é substituído enquanto a DAW está usando o plugin.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Kronos Audio Lab · Kronos Stutter (100% Gratuito)</span>
+      <span><a href="changelog.html">Histórico de Versões</a> · <a href="manifest.json">manifest.json</a> · 1920x1080 60 FPS</span>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Video Modal -->
+  <div id="videoModal" class="video-modal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="video-modal-dialog">
+      <div class="video-modal-top">
+        <strong id="videoModalTitle">Kronos Stutter</strong>
+        <button type="button" id="videoModalClose" class="btn">Fechar (Esc)</button>
+      </div>
+      <video id="videoModalPlayer" controls loop playsinline></video>
+    </div>
+  </div>
+
+  <script src="app.js?v=2" defer></script>
+  <script src="releases-client.js?v=2" defer></script>
+</body>
+</html>

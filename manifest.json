@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-11-29T22:47:55.913Z",
+  "repo": "RiamGabriel123/kronos-stutter-releases",
+  "site_url": "https://riamgabriel123.github.io/kronos-stutter-releases/",
+  "pricing": "free",
+  "version": "1.0.0",
+  "latest_version": "1.0.0",
+  "channel": "stable",
+  "published_at": "2026-11-29T19:33:54Z",
+  "notes": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio.",
+  "changelog": {
+    "added": [],
+    "fixed": [],
+    "performance": [
+      "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+    ],
+    "ui": [],
+    "other": [],
+    "markdown": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+  },
+  "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+  "download_mac": "",
+  "download_page": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.0.0",
+  "compatibility": {
+    "windows": true,
+    "macos": false,
+    "macos_arch": [],
+    "linux": false,
+    "formats": [
+      "installer-exe"
+    ],
+    "daws": [
+      "FL Studio",
+      "Ableton Live",
+      "Logic Pro",
+      "Steinberg Cubase",
+      "Studio One",
+      "REAPER"
+    ]
+  },
+  "assets": [
+    {
+      "name": "KronosStutter-Setup-1.0.0-Win64.exe",
+      "os": "windows",
+      "format": "installer-exe",
+      "arch": "x64",
+      "label": "Instalador Windows (.exe · VST3 + Standalone)",
+      "size_bytes": 5331189,
+      "size_human": "5.1 MB",
+      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+      "download_count": 1,
+      "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
+    }
+  ],
+  "latest_stable": {
+    "tag_name": "v1.0.0",
+    "version": "1.0.0",
+    "name": "Kronos Stutter v1.0.0 (Beta)",
+    "channel": "stable",
+    "prerelease": false,
+    "published_at": "2026-11-29T19:33:54Z",
+    "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.0.0",
+    "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+    "download_mac": "",
+    "download_linux": "",
+    "notes": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio.",
+    "changelog": {
+      "added": [],
+      "fixed": [],
+      "performance": [
+        "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+      ],
+      "ui": [],
+      "other": [],
+      "markdown": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+    },
+    "compatibility": {
+      "windows": true,
+      "macos": false,
+      "macos_arch": [],
+      "linux": false,
+      "formats": [
+        "installer-exe"
+      ],
+      "daws": [
+        "FL Studio",
+        "Ableton Live",
+        "Logic Pro",
+        "Steinberg Cubase",
+        "Studio One",
+        "REAPER"
+      ]
+    },
+    "assets": [
+      {
+        "name": "KronosStutter-Setup-1.0.0-Win64.exe",
+        "os": "windows",
+        "format": "installer-exe",
+        "arch": "x64",
+        "label": "Instalador Windows (.exe · VST3 + Standalone)",
+        "size_bytes": 5331189,
+        "size_human": "5.1 MB",
+        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+        "download_count": 1,
+        "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
+      }
+    ]
+  },
+  "latest_prerelease": null,
+  "releases": [
+    {
+      "tag_name": "v1.0.0",
+      "version": "1.0.0",
+      "name": "Kronos Stutter v1.0.0 (Beta)",
+      "channel": "stable",
+      "prerelease": false,
+      "published_at": "2026-11-29T19:33:54Z",
+      "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.0.0",
+      "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+      "download_mac": "",
+      "download_linux": "",
+      "notes": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio.",
+      "changelog": {
+        "added": [],
+        "fixed": [],
+        "performance": [
+          "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+        ],
+        "ui": [],
+        "other": [],
+        "markdown": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+      },
+      "compatibility": {
+        "windows": true,
+        "macos": false,
+        "macos_arch": [],
+        "linux": false,
+        "formats": [
+          "installer-exe"
+        ],
+        "daws": [
+          "FL Studio",
+          "Ableton Live",
+          "Logic Pro",
+          "Steinberg Cubase",
+          "Studio One",
+          "REAPER"
+        ]
+      },
+      "assets": [
+        {
+          "name": "KronosStutter-Setup-1.0.0-Win64.exe",
+          "os": "windows",
+          "format": "installer-exe",
+          "arch": "x64",
+          "label": "Instalador Windows (.exe · VST3 + Standalone)",
+          "size_bytes": 5331189,
+          "size_human": "5.1 MB",
+          "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+          "download_count": 1,
+          "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+SIL Open Font License 1.1 Attribution Notice
+=========================================
+
+Kronos Audio Lab embeds the following SIL Open Font License 1.1 typefaces:
+
+1. Space Grotesk (Regular, Medium, SemiBold, Bold)
+   Copyright 2018 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+2. Sora (Regular, SemiBold, Bold)
+   Copyright 2020 The Sora Project Authors (https://github.com/sora-xor/sora-font)
+
+3. Orbitron (Bold)
+   Copyright 2009 The Orbitron Project Authors (Matt McInerney)
+
+All typefaces above are licensed under the SIL Open Font License, Version 1.1.

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Histórico de Versões &amp; Changelog — Kronos Stutter</title>
+  <meta name="description" content="Histórico completo de versões, novidades, correções de bugs, melhorias de desempenho, checksums SHA-256 e downloads oficiais do Kronos Stutter via GitHub Releases.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Histórico de Versões — Kronos Stutter">
+  <meta property="og:description" content="Acompanhe todas as releases estáveis e experimentais do Kronos Stutter sincronizadas automaticamente com o GitHub Releases.">
+  <meta property="og:image" content="https://riamgabriel123.github.io/kronos-stutter-releases/assets/og-banner.png">
+  <link rel="canonical" href="https://riamgabriel123.github.io/kronos-stutter-releases/changelog.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark" aria-label="Kronos Stutter Início">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>KRONOS STUTTER</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Seções principais">
+        <a href="index.html#recursos">Recursos em Vídeo</a>
+        <a href="index.html#ab-console">Comparação A/B</a>
+        <a href="index.html#compatibilidade">DAWs &amp; Specs</a>
+        <a href="index.html#download">Downloads</a>
+        <a href="changelog.html" class="is-current">Histórico</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn">Voltar ao Site</a>
+        <a href="index.html#download" class="btn btn-primary" data-bind="nav-download">Baixar Grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:28px;">
+      <div class="container">
+        <div class="hero-header" style="margin-bottom:28px;">
+          <span class="eyebrow mint">Sincronizado com GitHub Releases &amp; manifest.json</span>
+          <h1>Histórico de Versões</h1>
+          <p class="hero-lead">
+            Todas as versões estáveis e previews experimentais do Kronos Stutter (100% gratuito), com notas categorizadas,
+            data de lançamento, verificação SHA-256 e downloads diretos.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" data-cl-filter="all" aria-pressed="true">Todas as Versões</button>
+            <button type="button" class="btn" data-cl-filter="stable" aria-pressed="false">Somente Estáveis</button>
+            <button type="button" class="btn" data-cl-filter="prerelease" aria-pressed="false">Beta / Experimental</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:12px;">
+      <div class="container">
+        <div id="changelogRoot" class="changelog-list">
+          <div class="release-entry">Carregando histórico oficial diretamente do GitHub Releases...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Kronos Audio Lab · Kronos Stutter (100% Gratuito)</span>
+      <span><a href="index.html">Página Inicial</a> · <a href="manifest.json">manifest.json</a></span>
+    </div>
+  </footer>
+
+  <script src="releases-client.js?v=2" defer></script>
+</body>
+</html>
