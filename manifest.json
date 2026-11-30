@@ -1,33 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T13:48:07.535Z",
+  "generated_at": "2026-11-30T14:17:38.501Z",
   "repo": "RiamGabriel123/kronos-stutter-releases",
   "site_url": "https://kronos-stutter.vercel.app/",
   "pricing": "free",
-  "version": "1.0.0",
-  "latest_version": "1.0.0",
+  "version": "1.1.0",
+  "latest_version": "1.1.0",
   "channel": "stable",
-  "published_at": "2026-11-29T19:33:54Z",
-  "notes": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio.",
+  "published_at": "2026-11-30T14:17:05Z",
+  "notes": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW.",
   "changelog": {
-    "added": [],
-    "fixed": [],
+    "added": [
+      "Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (ESTÁVEL / BETA), controle AUTO: ON/OFF, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.",
+      "Central de downloads automatizada integrada ao manifesto público de versões (manifest.json) com instalador Windows x64 e pacote portátil VST3 ZIP."
+    ],
+    "fixed": [
+      "Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).",
+      "Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs)."
+    ],
     "performance": [
-      "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+      "Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
     ],
     "ui": [],
     "other": [],
-    "markdown": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+    "markdown": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
   },
-  "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+  "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
   "download_mac": "",
-  "download_page": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.0.0",
+  "download_page": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.1.0",
   "compatibility": {
     "windows": true,
     "macos": false,
     "macos_arch": [],
     "linux": false,
     "formats": [
+      "vst3",
       "installer-exe"
     ],
     "daws": [
@@ -41,39 +48,57 @@
   },
   "assets": [
     {
-      "name": "KronosStutter-Setup-1.0.0-Win64.exe",
+      "name": "KronosStutter-1.1.0-Win64-VST3.zip",
+      "os": "windows",
+      "format": "vst3",
+      "arch": "x64",
+      "label": "Bundle VST3 Portátil (Windows x64)",
+      "size_bytes": 3539864,
+      "size_human": "3.4 MB",
+      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-1.1.0-Win64-VST3.zip",
+      "download_count": 0,
+      "sha256": "00ab080f3166a5d6462c5c3d12b70963e781e01a1b6292516e117bbe35a1274d"
+    },
+    {
+      "name": "KronosStutter-Setup-1.1.0-Win64.exe",
       "os": "windows",
       "format": "installer-exe",
       "arch": "x64",
       "label": "Instalador Windows (.exe · VST3 + Standalone)",
-      "size_bytes": 5331189,
+      "size_bytes": 5350262,
       "size_human": "5.1 MB",
-      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-      "download_count": 6,
-      "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
+      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
+      "download_count": 0,
+      "sha256": "948dc7da049abb118f92cebd883f45b3610b97dd554142b41d592a00db7205f7"
     }
   ],
   "latest_stable": {
-    "tag_name": "v1.0.0",
-    "version": "1.0.0",
-    "name": "Kronos Stutter v1.0.0 (Beta)",
+    "tag_name": "v1.1.0",
+    "version": "1.1.0",
+    "name": "Kronos Stutter v1.1.0",
     "channel": "stable",
     "prerelease": false,
-    "published_at": "2026-11-29T19:33:54Z",
-    "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.0.0",
-    "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
+    "published_at": "2026-11-30T14:17:05Z",
+    "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.1.0",
+    "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
     "download_mac": "",
     "download_linux": "",
-    "notes": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio.",
+    "notes": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW.",
     "changelog": {
-      "added": [],
-      "fixed": [],
+      "added": [
+        "Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (ESTÁVEL / BETA), controle AUTO: ON/OFF, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.",
+        "Central de downloads automatizada integrada ao manifesto público de versões (manifest.json) com instalador Windows x64 e pacote portátil VST3 ZIP."
+      ],
+      "fixed": [
+        "Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).",
+        "Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs)."
+      ],
       "performance": [
-        "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+        "Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
       ],
       "ui": [],
       "other": [],
-      "markdown": "Primeira versao Beta Windows x64 (VST3 + Standalone, runtime estatico /MT) com checagem automatica de atualizacoes (ATT) apontando para este repositorio."
+      "markdown": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
     },
     "compatibility": {
       "windows": true,
@@ -81,6 +106,7 @@
       "macos_arch": [],
       "linux": false,
       "formats": [
+        "vst3",
         "installer-exe"
       ],
       "daws": [
@@ -94,21 +120,106 @@
     },
     "assets": [
       {
-        "name": "KronosStutter-Setup-1.0.0-Win64.exe",
+        "name": "KronosStutter-1.1.0-Win64-VST3.zip",
+        "os": "windows",
+        "format": "vst3",
+        "arch": "x64",
+        "label": "Bundle VST3 Portátil (Windows x64)",
+        "size_bytes": 3539864,
+        "size_human": "3.4 MB",
+        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-1.1.0-Win64-VST3.zip",
+        "download_count": 0,
+        "sha256": "00ab080f3166a5d6462c5c3d12b70963e781e01a1b6292516e117bbe35a1274d"
+      },
+      {
+        "name": "KronosStutter-Setup-1.1.0-Win64.exe",
         "os": "windows",
         "format": "installer-exe",
         "arch": "x64",
         "label": "Instalador Windows (.exe · VST3 + Standalone)",
-        "size_bytes": 5331189,
+        "size_bytes": 5350262,
         "size_human": "5.1 MB",
-        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-        "download_count": 6,
-        "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
+        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
+        "download_count": 0,
+        "sha256": "948dc7da049abb118f92cebd883f45b3610b97dd554142b41d592a00db7205f7"
       }
     ]
   },
   "latest_prerelease": null,
   "releases": [
+    {
+      "tag_name": "v1.1.0",
+      "version": "1.1.0",
+      "name": "Kronos Stutter v1.1.0",
+      "channel": "stable",
+      "prerelease": false,
+      "published_at": "2026-11-30T14:17:05Z",
+      "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.1.0",
+      "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
+      "download_mac": "",
+      "download_linux": "",
+      "notes": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW.",
+      "changelog": {
+        "added": [
+          "Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (ESTÁVEL / BETA), controle AUTO: ON/OFF, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.",
+          "Central de downloads automatizada integrada ao manifesto público de versões (manifest.json) com instalador Windows x64 e pacote portátil VST3 ZIP."
+        ],
+        "fixed": [
+          "Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).",
+          "Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs)."
+        ],
+        "performance": [
+          "Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
+        ],
+        "ui": [],
+        "other": [],
+        "markdown": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
+      },
+      "compatibility": {
+        "windows": true,
+        "macos": false,
+        "macos_arch": [],
+        "linux": false,
+        "formats": [
+          "vst3",
+          "installer-exe"
+        ],
+        "daws": [
+          "FL Studio",
+          "Ableton Live",
+          "Logic Pro",
+          "Steinberg Cubase",
+          "Studio One",
+          "REAPER"
+        ]
+      },
+      "assets": [
+        {
+          "name": "KronosStutter-1.1.0-Win64-VST3.zip",
+          "os": "windows",
+          "format": "vst3",
+          "arch": "x64",
+          "label": "Bundle VST3 Portátil (Windows x64)",
+          "size_bytes": 3539864,
+          "size_human": "3.4 MB",
+          "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-1.1.0-Win64-VST3.zip",
+          "download_count": 0,
+          "sha256": "00ab080f3166a5d6462c5c3d12b70963e781e01a1b6292516e117bbe35a1274d"
+        },
+        {
+          "name": "KronosStutter-Setup-1.1.0-Win64.exe",
+          "os": "windows",
+          "format": "installer-exe",
+          "arch": "x64",
+          "label": "Instalador Windows (.exe · VST3 + Standalone)",
+          "size_bytes": 5350262,
+          "size_human": "5.1 MB",
+          "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
+          "download_count": 0,
+          "sha256": "948dc7da049abb118f92cebd883f45b3610b97dd554142b41d592a00db7205f7"
+        }
+      ]
+    },
     {
       "tag_name": "v1.0.0",
       "version": "1.0.0",
@@ -158,7 +269,7 @@
           "size_bytes": 5331189,
           "size_human": "5.1 MB",
           "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-          "download_count": 6,
+          "download_count": 8,
           "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
         }
       ]
