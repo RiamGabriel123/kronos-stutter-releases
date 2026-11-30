@@ -356,7 +356,7 @@
     if (!root) return;
 
     if (!state.releases.length) {
-      root.replaceChildren(el('p', 'dl-meta-line', 'Nenhuma release encontrada no momento. Consulte o repositório oficial no GitHub.'));
+      root.replaceChildren(el('p', 'dl-meta-line', 'Nenhuma versão disponível no momento. Atualize a página em alguns instantes.'));
       return;
     }
 
@@ -385,7 +385,7 @@
         el(
           'div',
           'dl-meta-line',
-          `Lançamento: ${formatDatePtBr(rel.published_at)} · Tag ${rel.tag_name} · Fonte: ${state.source === 'github-api+manifest' ? 'GitHub Releases API' : 'Manifesto CDN'}`
+          `Lançamento: ${formatDatePtBr(rel.published_at)} · Tag ${rel.tag_name} · Canal sincronizado automaticamente`
         )
       );
       topRow.appendChild(leftMeta);
@@ -489,15 +489,10 @@
           el(
             'p',
             'dl-meta-line',
-            `Esta release (${rel.tag_name}) ainda não possui pacote publicado para ${platformTitle}. ` +
-            'O workflow multiplataforma para macOS Universal (Intel + Apple Silicon · VST3 + AU + Standalone) já está configurado no CI/CD e aparecerá aqui automaticamente assim que a próxima release com runner macOS for publicada.'
+            `Esta versão (${rel.tag_name}) ainda não possui instalador compilado para ${platformTitle}. ` +
+            'O pipeline multiplataforma para macOS Universal (Intel + Apple Silicon · VST3 + AU + Standalone) já está integrado ao sistema e será listado aqui automaticamente na próxima compilação Apple.'
           )
         );
-        const relPage = el('a', 'btn', 'Ver Release no GitHub');
-        relPage.href = rel.html_url;
-        relPage.target = '_blank';
-        relPage.rel = 'noopener noreferrer';
-        emptyCard.appendChild(relPage);
         grid.appendChild(emptyCard);
       }
       panel.appendChild(grid);
@@ -510,11 +505,6 @@
       const clLink = el('a', 'btn', 'Ver Histórico Completo de Versões');
       clLink.href = 'changelog.html';
       notesRow.appendChild(clLink);
-      const ghLink = el('a', 'media-link', 'Página oficial no GitHub');
-      ghLink.href = rel.html_url;
-      ghLink.target = '_blank';
-      ghLink.rel = 'noopener noreferrer';
-      notesRow.appendChild(ghLink);
       notesCard.appendChild(notesRow);
       panel.appendChild(notesCard);
 
@@ -586,12 +576,6 @@
         left.appendChild(el('h2', 'dl-ver-title', `${rel.name} (v${rel.version})`));
         left.appendChild(el('div', 'dl-meta-line', `Publicado em ${formatDatePtBr(rel.published_at)} · Tag ${rel.tag_name}`));
         head.appendChild(left);
-
-        const ghBtn = el('a', 'btn', 'Abrir Release no GitHub');
-        ghBtn.href = rel.html_url;
-        ghBtn.target = '_blank';
-        ghBtn.rel = 'noopener noreferrer';
-        head.appendChild(ghBtn);
         entry.appendChild(head);
 
         // Categorized changelog groups

@@ -9,7 +9,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const DEFAULT_REPO = process.env.KRONOS_UPDATE_REPO || 'RiamGabriel123/kronos-stutter-releases';
-const SITE_URL = 'https://riamgabriel123.github.io/kronos-stutter-releases/';
+const SITE_URL = 'https://kronos-stutter.vercel.app/';
 
 function parseArgs(argv) {
   const opts = {
