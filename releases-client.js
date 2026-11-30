@@ -499,8 +499,8 @@
 
       // Release changelog highlights + link to dedicated changelog.html
       const notesCard = el('div', 'dl-notes-card');
-      notesCard.appendChild(el('strong', '', `Notas da versão v${rel.version}`));
-      notesCard.appendChild(el('p', 'dl-meta-line', rel.notes || 'Correções e melhorias gerais de estabilidade.'));
+      notesCard.appendChild(el('strong', '', `Notas da versão v${rel.version} — O que foi corrigido e atualizado`));
+      notesCard.appendChild(renderCategorizedChangelog(rel));
       const notesRow = el('div', 'media-export-row');
       const clLink = el('a', 'btn', 'Ver Histórico Completo de Versões');
       clLink.href = 'changelog.html';
@@ -535,6 +535,32 @@
     };
 
     draw();
+  }
+
+  function renderCategorizedChangelog(rel) {
+    const ch = rel.changelog || parseChangelogFromMarkdown(rel.notes);
+    const groups = [
+      { key: 'fixed', title: 'Correções de bugs' },
+      { key: 'added', title: 'Novas funcionalidades' },
+      { key: 'performance', title: 'Melhorias de desempenho' },
+      { key: 'ui', title: 'Alterações de interface' },
+      { key: 'other', title: 'Notas gerais' },
+    ].filter((g) => Array.isArray(ch[g.key]) && ch[g.key].length > 0);
+
+    if (groups.length > 0) {
+      const cols = el('div', 'changelog-columns');
+      for (const g of groups) {
+        const box = el('div', 'changelog-group');
+        box.appendChild(el('h4', '', g.title));
+        const ul = el('ul');
+        for (const line of ch[g.key]) ul.appendChild(el('li', '', line));
+        box.appendChild(ul);
+        cols.appendChild(box);
+      }
+      return cols;
+    }
+
+    return el('p', 'dl-meta-line', rel.notes || 'Correções e melhorias gerais de estabilidade.');
   }
 
   function renderChangelogPage(state) {
@@ -579,29 +605,7 @@
         entry.appendChild(head);
 
         // Categorized changelog groups
-        const ch = rel.changelog || parseChangelogFromMarkdown(rel.notes);
-        const groups = [
-          { key: 'added', title: 'Novas funcionalidades' },
-          { key: 'fixed', title: 'Correções de bugs' },
-          { key: 'performance', title: 'Melhorias de desempenho' },
-          { key: 'ui', title: 'Alterações de interface' },
-          { key: 'other', title: 'Notas gerais' },
-        ].filter((g) => Array.isArray(ch[g.key]) && ch[g.key].length > 0);
-
-        if (groups.length > 0) {
-          const cols = el('div', 'changelog-columns');
-          for (const g of groups) {
-            const box = el('div', 'changelog-group');
-            box.appendChild(el('h4', '', g.title));
-            const ul = el('ul');
-            for (const line of ch[g.key]) ul.appendChild(el('li', '', line));
-            box.appendChild(ul);
-            cols.appendChild(box);
-          }
-          entry.appendChild(cols);
-        } else if (rel.notes) {
-          entry.appendChild(el('p', 'dl-meta-line', rel.notes));
-        }
+        entry.appendChild(renderCategorizedChangelog(rel));
 
         // Assets + SHA-256
         if (Array.isArray(rel.assets) && rel.assets.length > 0) {

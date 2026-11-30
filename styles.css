@@ -858,6 +858,11 @@ a {
   border: 1px solid var(--border-subtle);
 }
 
+.dl-notes-card .changelog-columns {
+  margin-top: 14px;
+  margin-bottom: 14px;
+}
+
 .dl-prev-list {
   margin-top: 16px;
   display: grid;
