@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T23:09:38.220Z",
+  "generated_at": "2026-11-30T06:57:49.345Z",
   "repo": "RiamGabriel123/kronos-stutter-releases",
   "site_url": "https://riamgabriel123.github.io/kronos-stutter-releases/",
   "pricing": "free",
@@ -49,7 +49,7 @@
       "size_bytes": 5331189,
       "size_human": "5.1 MB",
       "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-      "download_count": 2,
+      "download_count": 4,
       "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
     }
   ],
@@ -102,7 +102,7 @@
         "size_bytes": 5331189,
         "size_human": "5.1 MB",
         "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-        "download_count": 2,
+        "download_count": 4,
         "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
       }
     ]
@@ -158,7 +158,7 @@
           "size_bytes": 5331189,
           "size_human": "5.1 MB",
           "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-          "download_count": 2,
+          "download_count": 4,
           "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
         }
       ]
