@@ -1,33 +1,36 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T02:37:11.963Z",
+  "generated_at": "2026-12-11T01:56:37.982Z",
   "repo": "RiamGabriel123/kronos-stutter-releases",
   "site_url": "https://kronos-stutter.vercel.app/",
   "pricing": "free",
-  "version": "1.1.0",
-  "latest_version": "1.1.0",
+  "version": "1.2.0",
+  "latest_version": "1.2.0",
   "channel": "stable",
-  "published_at": "2026-11-30T14:17:05Z",
-  "notes": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW.",
+  "published_at": "2026-12-11T01:56:20Z",
+  "notes": "### Novas funcionalidades\n- Atualização 1-clique dentro do próprio plugin (`ATUALIZAR AGORA`): baixa o pacote em segundo plano com barra de progresso, verifica integridade `SHA-256` em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).\n- Pontos de gatilho interativos na waveform (`ORIGINAL`): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão `×` na base para remover com transição suave.\n- Novo editor flutuante `EDITAR STEP` no modo `CPLX` aberto com 1 clique, com controles dedicados de `MODO`, `SUBDIVISÃO`, `DURAÇÃO` e `TOM (PITCH)` e preview em tempo real.\n\n### Correções de bugs\n- Corrigido o bug em que clicar em `CPLX` (ou `FREE`) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.\n- Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações.\n\n### Melhorias de interface\n- Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.\n- Novo switch hardware `ATIVO / DESLIGADO` no módulo `STUTTER RAMP` (com indicação automática `COMPLEXO` no modo CPLX).\n- Cabeçalho mais limpo sem o subtítulo redundante abaixo de `KRONOS STUTTER` e aba `AVANÇADO & FILTROS` simplificada mantendo apenas os controles essenciais (`MIDI PITCH` e `NORM -0.3`).",
   "changelog": {
     "added": [
-      "Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (ESTÁVEL / BETA), controle AUTO: ON/OFF, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.",
-      "Central de downloads automatizada integrada ao manifesto público de versões (manifest.json) com instalador Windows x64 e pacote portátil VST3 ZIP."
+      "Atualização 1-clique dentro do próprio plugin (ATUALIZAR AGORA): baixa o pacote em segundo plano com barra de progresso, verifica integridade SHA-256 em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).",
+      "Pontos de gatilho interativos na waveform (ORIGINAL): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão × na base para remover com transição suave.",
+      "Novo editor flutuante EDITAR STEP no modo CPLX aberto com 1 clique, com controles dedicados de MODO, SUBDIVISÃO, DURAÇÃO e TOM (PITCH) e preview em tempo real."
     ],
     "fixed": [
-      "Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).",
-      "Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs)."
+      "Corrigido o bug em que clicar em CPLX (ou FREE) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.",
+      "Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações."
     ],
-    "performance": [
-      "Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
+    "performance": [],
+    "ui": [
+      "Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.",
+      "Novo switch hardware ATIVO / DESLIGADO no módulo STUTTER RAMP (com indicação automática COMPLEXO no modo CPLX).",
+      "Cabeçalho mais limpo sem o subtítulo redundante abaixo de KRONOS STUTTER e aba AVANÇADO & FILTROS simplificada mantendo apenas os controles essenciais (MIDI PITCH e NORM -0.3)."
     ],
-    "ui": [],
     "other": [],
-    "markdown": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
+    "markdown": "### Novas funcionalidades\n- Atualização 1-clique dentro do próprio plugin (`ATUALIZAR AGORA`): baixa o pacote em segundo plano com barra de progresso, verifica integridade `SHA-256` em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).\n- Pontos de gatilho interativos na waveform (`ORIGINAL`): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão `×` na base para remover com transição suave.\n- Novo editor flutuante `EDITAR STEP` no modo `CPLX` aberto com 1 clique, com controles dedicados de `MODO`, `SUBDIVISÃO`, `DURAÇÃO` e `TOM (PITCH)` e preview em tempo real.\n\n### Correções de bugs\n- Corrigido o bug em que clicar em `CPLX` (ou `FREE`) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.\n- Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações.\n\n### Melhorias de interface\n- Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.\n- Novo switch hardware `ATIVO / DESLIGADO` no módulo `STUTTER RAMP` (com indicação automática `COMPLEXO` no modo CPLX).\n- Cabeçalho mais limpo sem o subtítulo redundante abaixo de `KRONOS STUTTER` e aba `AVANÇADO & FILTROS` simplificada mantendo apenas os controles essenciais (`MIDI PITCH` e `NORM -0.3`)."
   },
-  "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
+  "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-Setup-1.2.0-Win64.exe",
   "download_mac": "",
-  "download_page": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.1.0",
+  "download_page": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.2.0",
   "compatibility": {
     "windows": true,
     "macos": false,
@@ -48,57 +51,60 @@
   },
   "assets": [
     {
-      "name": "KronosStutter-1.1.0-Win64-VST3.zip",
+      "name": "KronosStutter-1.2.0-Win64-VST3.zip",
       "os": "windows",
       "format": "vst3",
       "arch": "x64",
       "label": "Bundle VST3 Portátil (Windows x64)",
-      "size_bytes": 3539864,
+      "size_bytes": 3568129,
       "size_human": "3.4 MB",
-      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-1.1.0-Win64-VST3.zip",
-      "download_count": 18,
-      "sha256": "00ab080f3166a5d6462c5c3d12b70963e781e01a1b6292516e117bbe35a1274d"
+      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-1.2.0-Win64-VST3.zip",
+      "download_count": 0,
+      "sha256": "2a71c303e4c188a0feb9a1dfcf12bcd25388154eea73755dddb335ca2d5baee7"
     },
     {
-      "name": "KronosStutter-Setup-1.1.0-Win64.exe",
+      "name": "KronosStutter-Setup-1.2.0-Win64.exe",
       "os": "windows",
       "format": "installer-exe",
       "arch": "x64",
       "label": "Instalador Windows (.exe · VST3 + Standalone)",
-      "size_bytes": 5350262,
+      "size_bytes": 5370418,
       "size_human": "5.1 MB",
-      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
-      "download_count": 22,
-      "sha256": "948dc7da049abb118f92cebd883f45b3610b97dd554142b41d592a00db7205f7"
+      "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-Setup-1.2.0-Win64.exe",
+      "download_count": 0,
+      "sha256": "60363e29ee6b2b9419556b5b297f5cc08cd716781f7cb449e99aa6e5a98e7bd1"
     }
   ],
   "latest_stable": {
-    "tag_name": "v1.1.0",
-    "version": "1.1.0",
-    "name": "Kronos Stutter v1.1.0",
+    "tag_name": "v1.2.0",
+    "version": "1.2.0",
+    "name": "Kronos Stutter v1.2.0",
     "channel": "stable",
     "prerelease": false,
-    "published_at": "2026-11-30T14:17:05Z",
-    "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.1.0",
-    "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
+    "published_at": "2026-12-11T01:56:20Z",
+    "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.2.0",
+    "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-Setup-1.2.0-Win64.exe",
     "download_mac": "",
     "download_linux": "",
-    "notes": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW.",
+    "notes": "### Novas funcionalidades\n- Atualização 1-clique dentro do próprio plugin (`ATUALIZAR AGORA`): baixa o pacote em segundo plano com barra de progresso, verifica integridade `SHA-256` em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).\n- Pontos de gatilho interativos na waveform (`ORIGINAL`): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão `×` na base para remover com transição suave.\n- Novo editor flutuante `EDITAR STEP` no modo `CPLX` aberto com 1 clique, com controles dedicados de `MODO`, `SUBDIVISÃO`, `DURAÇÃO` e `TOM (PITCH)` e preview em tempo real.\n\n### Correções de bugs\n- Corrigido o bug em que clicar em `CPLX` (ou `FREE`) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.\n- Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações.\n\n### Melhorias de interface\n- Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.\n- Novo switch hardware `ATIVO / DESLIGADO` no módulo `STUTTER RAMP` (com indicação automática `COMPLEXO` no modo CPLX).\n- Cabeçalho mais limpo sem o subtítulo redundante abaixo de `KRONOS STUTTER` e aba `AVANÇADO & FILTROS` simplificada mantendo apenas os controles essenciais (`MIDI PITCH` e `NORM -0.3`).",
     "changelog": {
       "added": [
-        "Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (ESTÁVEL / BETA), controle AUTO: ON/OFF, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.",
-        "Central de downloads automatizada integrada ao manifesto público de versões (manifest.json) com instalador Windows x64 e pacote portátil VST3 ZIP."
+        "Atualização 1-clique dentro do próprio plugin (ATUALIZAR AGORA): baixa o pacote em segundo plano com barra de progresso, verifica integridade SHA-256 em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).",
+        "Pontos de gatilho interativos na waveform (ORIGINAL): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão × na base para remover com transição suave.",
+        "Novo editor flutuante EDITAR STEP no modo CPLX aberto com 1 clique, com controles dedicados de MODO, SUBDIVISÃO, DURAÇÃO e TOM (PITCH) e preview em tempo real."
       ],
       "fixed": [
-        "Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).",
-        "Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs)."
+        "Corrigido o bug em que clicar em CPLX (ou FREE) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.",
+        "Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações."
       ],
-      "performance": [
-        "Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
+      "performance": [],
+      "ui": [
+        "Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.",
+        "Novo switch hardware ATIVO / DESLIGADO no módulo STUTTER RAMP (com indicação automática COMPLEXO no modo CPLX).",
+        "Cabeçalho mais limpo sem o subtítulo redundante abaixo de KRONOS STUTTER e aba AVANÇADO & FILTROS simplificada mantendo apenas os controles essenciais (MIDI PITCH e NORM -0.3)."
       ],
-      "ui": [],
       "other": [],
-      "markdown": "### Correções de bugs\n- Persistência completa de estado e modulações ao fechar e reabrir a janela do plugin no Ableton Live e em outras DAWs além do FL Studio (o áudio editado não volta mais para o áudio original).\n- Disparo de MIDI em qualquer nota do Piano Roll: qualquer nota tocada agora dispara a sample já editada (não exige mais a nota central fixa no Ableton e demais DAWs).\n\n### Novas funcionalidades\n- Sistema nativo de verificação de atualizações com Semantic Versioning 2.0, alternância de canal (`ESTÁVEL` / `BETA`), controle `AUTO: ON/OFF`, verificação manual e exibição de changelog e SHA-256 direto no modal do plugin.\n- Central de downloads automatizada integrada ao manifesto público de versões (`manifest.json`) com instalador Windows x64 e pacote portátil VST3 ZIP.\n\n### Melhorias de desempenho\n- Verificação de atualizações 100% assíncrona em thread dedicada de baixa prioridade, com zero impacto na audio thread, latência ou estabilidade da DAW."
+      "markdown": "### Novas funcionalidades\n- Atualização 1-clique dentro do próprio plugin (`ATUALIZAR AGORA`): baixa o pacote em segundo plano com barra de progresso, verifica integridade `SHA-256` em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).\n- Pontos de gatilho interativos na waveform (`ORIGINAL`): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão `×` na base para remover com transição suave.\n- Novo editor flutuante `EDITAR STEP` no modo `CPLX` aberto com 1 clique, com controles dedicados de `MODO`, `SUBDIVISÃO`, `DURAÇÃO` e `TOM (PITCH)` e preview em tempo real.\n\n### Correções de bugs\n- Corrigido o bug em que clicar em `CPLX` (ou `FREE`) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.\n- Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações.\n\n### Melhorias de interface\n- Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.\n- Novo switch hardware `ATIVO / DESLIGADO` no módulo `STUTTER RAMP` (com indicação automática `COMPLEXO` no modo CPLX).\n- Cabeçalho mais limpo sem o subtítulo redundante abaixo de `KRONOS STUTTER` e aba `AVANÇADO & FILTROS` simplificada mantendo apenas os controles essenciais (`MIDI PITCH` e `NORM -0.3`)."
     },
     "compatibility": {
       "windows": true,
@@ -120,33 +126,109 @@
     },
     "assets": [
       {
-        "name": "KronosStutter-1.1.0-Win64-VST3.zip",
+        "name": "KronosStutter-1.2.0-Win64-VST3.zip",
         "os": "windows",
         "format": "vst3",
         "arch": "x64",
         "label": "Bundle VST3 Portátil (Windows x64)",
-        "size_bytes": 3539864,
+        "size_bytes": 3568129,
         "size_human": "3.4 MB",
-        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-1.1.0-Win64-VST3.zip",
-        "download_count": 18,
-        "sha256": "00ab080f3166a5d6462c5c3d12b70963e781e01a1b6292516e117bbe35a1274d"
+        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-1.2.0-Win64-VST3.zip",
+        "download_count": 0,
+        "sha256": "2a71c303e4c188a0feb9a1dfcf12bcd25388154eea73755dddb335ca2d5baee7"
       },
       {
-        "name": "KronosStutter-Setup-1.1.0-Win64.exe",
+        "name": "KronosStutter-Setup-1.2.0-Win64.exe",
         "os": "windows",
         "format": "installer-exe",
         "arch": "x64",
         "label": "Instalador Windows (.exe · VST3 + Standalone)",
-        "size_bytes": 5350262,
+        "size_bytes": 5370418,
         "size_human": "5.1 MB",
-        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
-        "download_count": 22,
-        "sha256": "948dc7da049abb118f92cebd883f45b3610b97dd554142b41d592a00db7205f7"
+        "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-Setup-1.2.0-Win64.exe",
+        "download_count": 0,
+        "sha256": "60363e29ee6b2b9419556b5b297f5cc08cd716781f7cb449e99aa6e5a98e7bd1"
       }
     ]
   },
   "latest_prerelease": null,
   "releases": [
+    {
+      "tag_name": "v1.2.0",
+      "version": "1.2.0",
+      "name": "Kronos Stutter v1.2.0",
+      "channel": "stable",
+      "prerelease": false,
+      "published_at": "2026-12-11T01:56:20Z",
+      "html_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/tag/v1.2.0",
+      "download_win": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-Setup-1.2.0-Win64.exe",
+      "download_mac": "",
+      "download_linux": "",
+      "notes": "### Novas funcionalidades\n- Atualização 1-clique dentro do próprio plugin (`ATUALIZAR AGORA`): baixa o pacote em segundo plano com barra de progresso, verifica integridade `SHA-256` em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).\n- Pontos de gatilho interativos na waveform (`ORIGINAL`): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão `×` na base para remover com transição suave.\n- Novo editor flutuante `EDITAR STEP` no modo `CPLX` aberto com 1 clique, com controles dedicados de `MODO`, `SUBDIVISÃO`, `DURAÇÃO` e `TOM (PITCH)` e preview em tempo real.\n\n### Correções de bugs\n- Corrigido o bug em que clicar em `CPLX` (ou `FREE`) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.\n- Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações.\n\n### Melhorias de interface\n- Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.\n- Novo switch hardware `ATIVO / DESLIGADO` no módulo `STUTTER RAMP` (com indicação automática `COMPLEXO` no modo CPLX).\n- Cabeçalho mais limpo sem o subtítulo redundante abaixo de `KRONOS STUTTER` e aba `AVANÇADO & FILTROS` simplificada mantendo apenas os controles essenciais (`MIDI PITCH` e `NORM -0.3`).",
+      "changelog": {
+        "added": [
+          "Atualização 1-clique dentro do próprio plugin (ATUALIZAR AGORA): baixa o pacote em segundo plano com barra de progresso, verifica integridade SHA-256 em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).",
+          "Pontos de gatilho interativos na waveform (ORIGINAL): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão × na base para remover com transição suave.",
+          "Novo editor flutuante EDITAR STEP no modo CPLX aberto com 1 clique, com controles dedicados de MODO, SUBDIVISÃO, DURAÇÃO e TOM (PITCH) e preview em tempo real."
+        ],
+        "fixed": [
+          "Corrigido o bug em que clicar em CPLX (ou FREE) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.",
+          "Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações."
+        ],
+        "performance": [],
+        "ui": [
+          "Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.",
+          "Novo switch hardware ATIVO / DESLIGADO no módulo STUTTER RAMP (com indicação automática COMPLEXO no modo CPLX).",
+          "Cabeçalho mais limpo sem o subtítulo redundante abaixo de KRONOS STUTTER e aba AVANÇADO & FILTROS simplificada mantendo apenas os controles essenciais (MIDI PITCH e NORM -0.3)."
+        ],
+        "other": [],
+        "markdown": "### Novas funcionalidades\n- Atualização 1-clique dentro do próprio plugin (`ATUALIZAR AGORA`): baixa o pacote em segundo plano com barra de progresso, verifica integridade `SHA-256` em cache único e aplica a instalação silenciosa automaticamente ao fechar a DAW (ou reinicia o aplicativo no modo Standalone).\n- Pontos de gatilho interativos na waveform (`ORIGINAL`): passe o mouse para visualizar e clicar para adicionar novos pontos de partida, clique em qualquer linha verde para selecionar o ponto inicial e passe o mouse sobre o botão `×` na base para remover com transição suave.\n- Novo editor flutuante `EDITAR STEP` no modo `CPLX` aberto com 1 clique, com controles dedicados de `MODO`, `SUBDIVISÃO`, `DURAÇÃO` e `TOM (PITCH)` e preview em tempo real.\n\n### Correções de bugs\n- Corrigido o bug em que clicar em `CPLX` (ou `FREE`) não exibia imediatamente os controles do painel de ritmo até alternar para outra aba.\n- Corrigida a proteção contra downloads duplicados da mesma versão no modal de atualizações.\n\n### Melhorias de interface\n- Novo modal de Changelog e Atualizações com seções coloridas, badges de versão/canal e formatação limpa sem Markdown bruto.\n- Novo switch hardware `ATIVO / DESLIGADO` no módulo `STUTTER RAMP` (com indicação automática `COMPLEXO` no modo CPLX).\n- Cabeçalho mais limpo sem o subtítulo redundante abaixo de `KRONOS STUTTER` e aba `AVANÇADO & FILTROS` simplificada mantendo apenas os controles essenciais (`MIDI PITCH` e `NORM -0.3`)."
+      },
+      "compatibility": {
+        "windows": true,
+        "macos": false,
+        "macos_arch": [],
+        "linux": false,
+        "formats": [
+          "vst3",
+          "installer-exe"
+        ],
+        "daws": [
+          "FL Studio",
+          "Ableton Live",
+          "Logic Pro",
+          "Steinberg Cubase",
+          "Studio One",
+          "REAPER"
+        ]
+      },
+      "assets": [
+        {
+          "name": "KronosStutter-1.2.0-Win64-VST3.zip",
+          "os": "windows",
+          "format": "vst3",
+          "arch": "x64",
+          "label": "Bundle VST3 Portátil (Windows x64)",
+          "size_bytes": 3568129,
+          "size_human": "3.4 MB",
+          "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-1.2.0-Win64-VST3.zip",
+          "download_count": 0,
+          "sha256": "2a71c303e4c188a0feb9a1dfcf12bcd25388154eea73755dddb335ca2d5baee7"
+        },
+        {
+          "name": "KronosStutter-Setup-1.2.0-Win64.exe",
+          "os": "windows",
+          "format": "installer-exe",
+          "arch": "x64",
+          "label": "Instalador Windows (.exe · VST3 + Standalone)",
+          "size_bytes": 5370418,
+          "size_human": "5.1 MB",
+          "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.2.0/KronosStutter-Setup-1.2.0-Win64.exe",
+          "download_count": 0,
+          "sha256": "60363e29ee6b2b9419556b5b297f5cc08cd716781f7cb449e99aa6e5a98e7bd1"
+        }
+      ]
+    },
     {
       "tag_name": "v1.1.0",
       "version": "1.1.0",
@@ -203,7 +285,7 @@
           "size_bytes": 3539864,
           "size_human": "3.4 MB",
           "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-1.1.0-Win64-VST3.zip",
-          "download_count": 18,
+          "download_count": 19,
           "sha256": "00ab080f3166a5d6462c5c3d12b70963e781e01a1b6292516e117bbe35a1274d"
         },
         {
@@ -215,7 +297,7 @@
           "size_bytes": 5350262,
           "size_human": "5.1 MB",
           "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.1.0/KronosStutter-Setup-1.1.0-Win64.exe",
-          "download_count": 22,
+          "download_count": 24,
           "sha256": "948dc7da049abb118f92cebd883f45b3610b97dd554142b41d592a00db7205f7"
         }
       ]
@@ -269,7 +351,7 @@
           "size_bytes": 5331189,
           "size_human": "5.1 MB",
           "download_url": "https://github.com/RiamGabriel123/kronos-stutter-releases/releases/download/v1.0.0/KronosStutter-Setup-1.0.0-Win64.exe",
-          "download_count": 22,
+          "download_count": 23,
           "sha256": "3fbcbfbd5cdb1e364955245f5bd3cc4f651b8eb98954b8037e977b55023588ce"
         }
       ]
